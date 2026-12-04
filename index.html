@@ -1,0 +1,418 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+
+<meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Кубики&amp;Карти — підписка на настільні ігри та персональний підбір гри для вашого вечора.">
+  <title>Кубики&amp;Карти — ідеальна гра для вашого вечора</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Nunito+Sans:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+  <script src="https://cdn.tailwindcss.com"></script>
+
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            primary: 'var(--color-primary)',
+            'primary-hover': 'var(--color-primary-hover)',
+            dark: 'var(--color-dark)',
+            cream: 'var(--color-cream)',
+            muted: 'var(--color-muted)',
+            focus: 'var(--color-focus)',
+            tag: 'var(--color-tag)',
+            'tag-text': 'var(--color-tag-text)',
+            'card-border': 'var(--color-card-border)'
+          },
+          fontFamily: {
+            sans: ['Nunito Sans', 'Arial', 'sans-serif']
+          },
+          borderRadius: {
+            card: 'var(--radius-card)',
+            large: 'var(--radius-large)'
+          },
+          maxWidth: {
+            content: 'var(--container-width)'
+          },
+          boxShadow: {
+            card: 'var(--shadow-card)'
+          }
+        }
+      }
+    };
+  </script>
+  <script src="js/landing.js" defer></script>
+</head>
+<body>
+  <a class="skip-link" href="#main">Перейти до основного вмісту</a>
+
+
+<header class="bg-cream text-[#1E1B24] shadow-sm">
+  <div class="mx-auto max-w-[1200px] px-5">
+
+    <div class="flex min-h-16 md:min-h-[76px] items-center justify-between gap-4">
+
+      <a href="#home"
+         class="flex items-center gap-2 text-lg font-extrabold">
+        <span class="text-2xl" aria-hidden="true">🎲</span>
+        <span>Кубики&amp;Карти</span>
+      </a>
+
+      <nav class="hidden items-center gap-6 md:flex"
+           aria-label="Головна навігація">
+
+        <a href="#home" class="font-semibold text-primary">
+          Головна
+        </a>
+
+        <a href="#catalog"
+           class="font-semibold transition-colors hover:text-primary">
+          Каталог ігор
+        </a>
+
+        <a href="#about"
+           class="font-semibold transition-colors hover:text-primary">
+          Про нас
+        </a>
+
+      </nav>
+
+      <a href="#quiz"
+         class="hidden min-h-11 items-center justify-center
+                rounded-xl bg-primary px-5 py-3
+                font-semibold text-white transition-colors
+                hover:bg-primary-hover md:inline-flex">
+        Підібрати гру
+      </a>
+
+      <button id="tw-menu-toggle"
+              type="button"
+              class="inline-flex min-h-11 min-w-11 items-center
+                     justify-center rounded-lg text-2xl
+                     hover:bg-[#E8DED1] md:hidden"
+              aria-label="Відкрити меню"
+              aria-expanded="false"
+              aria-controls="tw-mobile-menu">
+        ☰
+      </button>
+
+    </div>
+
+    <nav id="tw-mobile-menu"
+         class="hidden flex-col gap-4 border-t
+                border-[#C9C1B7] py-5 md:hidden"
+         aria-label="Мобільна навігація">
+
+      <a href="#home" class="font-semibold hover:text-primary">
+        Головна
+      </a>
+
+      <a href="#catalog" class="font-semibold hover:text-primary">
+        Каталог ігор
+      </a>
+
+      <a href="#about" class="font-semibold hover:text-primary">
+        Про нас
+      </a>
+
+      <a href="#quiz"
+         class="flex min-h-11 items-center justify-center
+                rounded-xl 	bg-primary px-5 py-3
+                font-semibold text-white transition-colors
+                hover:bg-primary-hover">
+        Підібрати гру
+      </a>
+
+    </nav>
+
+  </div>
+</header>
+
+
+  <main id="main">
+    <section class="hero container" id="home" aria-labelledby="hero-title">
+      <div class="hero-content">
+        <h1 id="hero-title">Ідеальна настільна гра для вашого вечора</h1>
+        <p>Пройдіть короткий квіз, і ми підберемо настільну гру, яка пасуватиме саме вашій компанії.</p>
+        <a class="inline-flex min-h-[44px] w-full items-center
+       justify-center gap-2 rounded-xl
+       	bg-primary px-6 py-3 font-bold text-white
+       transition-[background-color,box-shadow] duration-200
+       hover:bg-primary-hover hover:shadow-md
+       focus-visible:ring-2
+       focus-visible:ring-focus
+       focus-visible:ring-offset-2
+       sm:w-auto" href="#quiz">Підібрати гру <span aria-hidden="true">→</span></a>
+      </div>
+    </section>
+
+    <section class="benefits section-cream" aria-labelledby="benefits-title">
+      <div class="container">
+        <div class="section-heading">
+          <h2 id="benefits-title">Чому обирають Кубики&amp;Карти?</h2>
+          <p>Ми подбали про все, щоб кожен ігровий вечір був особливим</p>
+        </div>
+        <div class="benefit-grid">
+          <article class="benefit-card">
+            <span class="line-icon" aria-hidden="true">▤</span>
+            <h3>Гнучка підписка</h3>
+            <p>Керуйте підпискою, змінюйте параметри та обирайте зручний формат.</p>
+          </article>
+          <article class="benefit-card">
+            <span class="line-icon play-icon" aria-hidden="true">▷</span>
+            <h3>Відеоправила</h3>
+            <p>Переглядайте відеоінструкції та швидше починайте грати.</p>
+          </article>
+          <article class="benefit-card">
+            <span class="line-icon" aria-hidden="true">☆</span>
+            <h3>Персональний підбір</h3>
+            <p>Ігри, підібрані відповідно до інтересів та вподобань вашої компанії.</p>
+          </article>
+          <article class="benefit-card">
+            <span class="line-icon" aria-hidden="true">✓</span>
+            <h3>Жодних дублікатів</h3>
+            <p>Ми враховуємо історію отриманих ігор, щоб уникати повторів.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="about section-white" id="about" aria-labelledby="about-title">
+      <div class="container about-layout">
+        <div class="about-copy">
+          <h2 id="about-title">Більше, ніж просто настільні ігри</h2>
+          <p class="about-intro">Ми створили сервіс, який допомагає знаходити нові ігри, відкривати цікаві механіки та проводити більше часу разом із близькими.</p>
+          <h3>Як це працює?</h3>
+          <ol class="steps-list">
+            <li><span class="step-number">1</span><div><strong>Розкажіть про свою компанію</strong><p>Вкажіть кількість гравців, інтереси та бажаний формат гри.</p></div></li>
+            <li><span class="step-number">2</span><div><strong>Отримайте персональний підбір</strong><p>Пройдіть короткий квіз і дізнайтеся, яка гра підійде саме вам.</p></div></li>
+            <li><span class="step-number">3</span><div><strong>Відкривайте нові враження</strong><p>Отримайте бокс із грою та насолоджуйтеся спільним вечором.</p></div></li>
+          </ol>
+        </div>
+        <img class="about-image" src="assets/images/about-board-game.jpg" alt="Настільна гра, розкладена на столі у затишній кімнаті" loading="lazy">
+      </div>
+    </section>
+
+    <section class="catalog section-cream" id="catalog" aria-labelledby="catalog-title">
+      <div class="container">
+        <div class="section-heading compact-heading">
+          <h2 id="catalog-title">Знайдіть гру для свого вечора</h2>
+          <p>Відкривайте нові настільні ігри для веселих зустрічей, затишних вечорів та незабутніх емоцій</p>
+        </div>
+        <div class="mx-auto grid max-w-3xl gap-6 sm:grid-cols-2">
+
+<article class="group flex h-full w-full flex-col
+                overflow-hidden rounded-xl border
+                border-card-border bg-white shadow-sm
+                transition duration-300
+                hover:-translate-y-1 hover:shadow-lg">
+
+  <div class="overflow-hidden">
+    <img src="assets/images/game-bunker.jpg"
+         alt="Настільна гра Бункер у жовтій коробці"
+         loading="lazy"
+         class="aspect-[3/2] w-full object-cover
+                transition-transform duration-300
+                group-hover:scale-105">
+  </div>
+
+  <div class="flex flex-1 flex-col gap-3 p-5">
+
+    <h3 class="text-xl font-extrabold text-[#1E1B24]">
+      БУНКЕР
+    </h3>
+
+    <span class="w-fit rounded-full bg-tag
+                 px-3 py-1 text-xs font-bold text-tag-text">
+      Для компанії
+    </span>
+
+    <p class="text-sm font-semibold text-[#292630]">
+      4–12 гравців
+    </p>
+
+    <p class="text-sm leading-relaxed text-muted">
+      «Бункер» — це напружена настільна гра,
+      у якій учасники аргументують, чому саме
+      вони мають потрапити до сховища.
+    </p>
+
+   <a href="#quiz"
+   class="mt-auto flex min-h-[44px] w-full
+          items-center justify-center rounded-lg
+          border-2 border-primary bg-white
+          px-4 py-2 font-bold text-primary
+          transition-colors duration-200
+          hover:bg-primary hover:text-white
+          focus-visible:ring-2
+          focus-visible:ring-focus
+          focus-visible:ring-offset-2">
+  Підібрати гру
+</a>
+
+  </div>
+
+</article>
+          <article class="flex min-w-0 flex-col gap-4 rounded-xl border border-card-border bg-white p-5 shadow-sm">
+            <h3 class="text-xl font-extrabold text-dark">Dixit</h3>
+            <p class="text-muted">Гра на асоціації. Придумайте підказку до ілюстрованої картки й спробуйте вгадати картку оповідача.</p>
+            <a class="mt-auto self-start font-bold text-primary underline hover:text-primary-hover" href="#video">Переглянути відеоогляд</a>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section-white py-12 md:py-16" id="video" aria-labelledby="video-title">
+      <div class="container">
+        <div class="section-heading">
+          <h2 id="video-title">Відеоогляд настільної гри Dixit</h2>
+          <p>Познайомтеся з грою на асоціації та її доповненнями.</p>
+        </div>
+        <!-- YouTube: адаптивний плеєр 16:9 і пряме посилання на відео. -->
+        <iframe class="mx-auto block aspect-video w-full max-w-3xl rounded-xl bg-dark shadow-card"
+                src="https://www.youtube-nocookie.com/embed/kImnhQJo7VU"
+                title="Dixit і його доповнення — відеоогляд Ігромаг"
+                loading="lazy" referrerpolicy="strict-origin-when-cross-origin"
+                allow="encrypted-media; picture-in-picture" allowfullscreen></iframe>
+        <p class="mt-4 text-center"><a class="underline" href="https://www.youtube.com/watch?v=kImnhQJo7VU">Відкрити огляд на YouTube</a></p>
+      </div>
+    </section>
+
+    <section class="section-cream py-12 md:py-16" id="location" aria-labelledby="location-title">
+      <div class="container">
+        <div class="section-heading">
+          <h2 id="location-title">Орієнтир у Львові</h2>
+          <p>Львівська опера, проспект Свободи, 28. Публічний орієнтир для зустрічі перед ігровим вечором.</p>
+        </div>
+        <div class="grid items-start gap-6 md:grid-cols-[2fr_1fr]">
+          <div class="min-w-0">
+            <!-- Google Maps: демонстраційна точка, ширина обмежена контейнером. -->
+            <iframe class="block aspect-[4/3] w-full rounded-xl bg-white shadow-card md:aspect-video"
+                    src="https://maps.google.com/maps?q=Lviv%20National%20Opera%2C%2028%20Svobody%20Avenue&amp;z=16&amp;output=embed"
+                    title="Карта Google Maps — Львівська опера"
+                    loading="lazy" referrerpolicy="strict-origin-when-cross-origin"
+                    allowfullscreen></iframe>
+            <p class="mt-4"><a class="underline" href="https://www.google.com/maps/search/?api=1&amp;query=Lviv+National+Opera">Відкрити на Google Maps</a></p>
+          </div>
+          <!-- Open-Meteo: динамічний інформер погоди за координатами Львова. -->
+          <aside class="min-w-0 rounded-xl bg-white p-5 shadow-card" aria-labelledby="weather-title">
+            <h3 class="text-xl font-extrabold" id="weather-title">Зараз у Львові</h3>
+            <p class="my-3" id="weather-status" role="status">Завантажуємо прогноз…</p>
+            <a class="text-sm underline" href="https://open-meteo.com/">Дані Open-Meteo</a>
+          </aside>
+        </div>
+      </div>
+    </section>
+
+    <section class="final-cta section-cream" id="quiz" aria-labelledby="cta-title">
+      <div class="container">
+        <div class="cta-panel">
+          <h2 id="cta-title">Підберіть гру для свого вечора</h2>
+          <p>Оберіть, як хочете провести час, і отримайте підказку для вибору гри.</p>
+          <form id="game-quiz" class="mx-auto mt-5 grid max-w-sm gap-3">
+            <label class="font-bold" for="game-mood">Який вечір плануєте?</label>
+            <select class="min-h-11 w-full rounded-lg border border-card-border bg-white px-3 text-dark"
+                    id="game-mood" required>
+              <option value="">Оберіть формат</option>
+              <option value="discussion">Хочемо багато спілкуватися</option>
+              <option value="creative">Любимо асоціації та фантазію</option>
+              <option value="cooperative">Хочемо грати однією командою</option>
+            </select>
+            <button class="min-h-11 rounded-xl bg-white px-5 py-3 font-bold text-dark
+                           transition-[background-color,box-shadow] hover:bg-cream hover:shadow-md
+                           focus-visible:ring-2 focus-visible:ring-focus focus-visible:ring-offset-2"
+                    type="submit">Отримати рекомендацію</button>
+            <p id="quiz-result" role="status"></p>
+          </form>
+        </div>
+      </div>
+    </section>
+  </main>
+
+
+<footer id="footer" class="	bg-dark px-5 py-12 text-white">
+
+  <div class="mx-auto max-w-[1200px]">
+
+    <div class="grid grid-cols-1 gap-8 md:grid-cols-3">
+
+      <!-- Бренд -->
+      <div>
+        <a href="#home"
+           class="text-xl font-extrabold transition-colors
+                  hover:text-[#D1CDD5]">
+          🎲 Кубики&amp;Карти
+        </a>
+
+        <p class="mt-4 text-sm leading-relaxed text-[#D1CDD5]">
+          Знаходимо ідеальні настільні ігри
+          для ваших вечорів.
+        </p>
+      </div>
+
+      <!-- Навігація -->
+      <nav aria-label="Додаткова навігація">
+
+        <h2 class="mb-4 text-lg font-bold">
+          Навігація
+        </h2>
+
+        <ul class="space-y-3 text-sm text-[#D1CDD5]">
+          <li>
+            <a href="#home"
+               class="transition-colors hover:text-white">
+              Головна
+            </a>
+          </li>
+          <li>
+            <a href="#catalog"
+               class="transition-colors hover:text-white">
+              Каталог ігор
+            </a>
+          </li>
+          <li>
+            <a href="#about"
+               class="transition-colors hover:text-white">
+              Про нас
+            </a>
+          </li>
+          <li>
+            <a href="#quiz"
+               class="transition-colors hover:text-white">
+              Підібрати гру
+            </a>
+          </li>
+        </ul>
+
+      </nav>
+
+    <div>
+        <h2 class="mb-4 text-lg font-bold">Медіа та розташування</h2>
+        <ul class="space-y-2 text-[#D1CDD5]">
+          <li><a class="hover:text-white" href="#video">Відеоогляд</a></li>
+          <li><a class="hover:text-white" href="#location">Карта та погода</a></li>
+        </ul>
+      </div>
+    </div>
+
+    <!-- Copyright -->
+    <div class="mt-10 border-t border-white/20 pt-6
+                text-center text-sm text-[#D1CDD5]">
+
+      <p>© 2026 Кубики&amp;Карти. Усі права захищені.</p>
+
+    </div>
+
+  </div>
+
+</footer>
+
+
+
+
+
+</body>
+</html>
