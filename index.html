@@ -10,6 +10,7 @@
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Nunito+Sans:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="css/feedback.css">
   <script src="https://cdn.tailwindcss.com"></script>
 
   <script>
@@ -45,6 +46,7 @@
     };
   </script>
   <script src="js/landing.js" defer></script>
+  <script src="js/validation.js" defer></script>
 </head>
 <body>
   <a class="skip-link" href="#main">Перейти до основного вмісту</a>
@@ -330,6 +332,55 @@
         </div>
       </div>
     </section>
+    <section id="feedback" class="feedback section-cream py-12 md:py-16" aria-labelledby="feedback-title">
+      <div class="feedback-card mx-auto rounded-2xl bg-white p-5 shadow-sm sm:p-8">
+        <h2 id="feedback-title" class="text-2xl font-extrabold text-dark md:text-3xl">Зворотний зв’язок</h2>
+        <p class="mb-6 mt-2">Є питання про гру чи підписку? Заповніть форму. Це демонстрація: дані не надсилаються.</p>
+        <form id="feedback-form" novalidate>
+          <p class="mb-3 text-sm">Усі поля обов’язкові.</p>
+          <div class="feedback-grid grid grid-cols-1 gap-4 md:grid-cols-2">
+            <div>
+              <label for="feedback-name">Ім’я</label>
+              <input id="feedback-name" class="feedback-input" name="name" type="text" autocomplete="name" required aria-describedby="feedback-name-error">
+              <p id="feedback-name-error" class="feedback-error" aria-live="polite"></p>
+            </div>
+            <div>
+              <label for="feedback-email">Електронна пошта</label>
+              <input id="feedback-email" class="feedback-input" name="email" type="email" autocomplete="email" required aria-describedby="feedback-email-error">
+              <p id="feedback-email-error" class="feedback-error" aria-live="polite"></p>
+            </div>
+            <div class="md:col-span-2">
+              <label for="feedback-phone">Телефон</label>
+              <input id="feedback-phone" class="feedback-input" name="phone" type="tel" autocomplete="tel" required aria-describedby="feedback-phone-hint feedback-phone-error">
+              <p id="feedback-phone-hint" class="text-sm">Приклад: +380501234567, без пробілів.</p>
+              <p id="feedback-phone-error" class="feedback-error" aria-live="polite"></p>
+            </div>
+            <div class="md:col-span-2">
+              <label for="feedback-message">Повідомлення</label>
+              <textarea id="feedback-message" class="feedback-input" name="message" rows="4" required aria-describedby="feedback-message-error"></textarea>
+              <p id="feedback-message-error" class="feedback-error" aria-live="polite"></p>
+            </div>
+            <div class="md:col-span-2">
+              <div class="feedback-consent">
+                <input id="feedback-consent" name="consent" type="checkbox" required aria-describedby="feedback-consent-error">
+                <label for="feedback-consent">Погоджуюся на обробку введених даних у межах цієї демонстрації.</label>
+              </div>
+              <p id="feedback-consent-error" class="feedback-error" aria-live="polite"></p>
+            </div>
+          </div>
+          <noscript><p>Для перевірки форми потрібно ввімкнути JavaScript.</p></noscript>
+          <button id="feedback-submit" type="submit" disabled class="feedback-button mt-5 w-full rounded-xl px-5 py-3 font-bold sm:w-auto">Перевірити форму</button>
+        </form>
+      </div>
+    </section>
+
+    <dialog id="feedback-success" aria-labelledby="feedback-success-title" aria-describedby="feedback-success-description">
+      <h2 id="feedback-success-title" class="text-xl font-extrabold">Дані перевірено</h2>
+      <p id="feedback-success-description">Форма успішно пройшла перевірку. Дані не надсилалися на сервер.</p>
+      <form method="dialog">
+        <button type="submit" class="feedback-button mt-4 rounded-xl px-5 py-3 font-bold" autofocus>Закрити</button>
+      </form>
+    </dialog>
   </main>
 
 
