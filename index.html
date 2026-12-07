@@ -11,6 +11,9 @@
   <link href="https://fonts.googleapis.com/css2?family=Nunito+Sans:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="css/style.css">
   <link rel="stylesheet" href="css/feedback.css">
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@11.2.10/swiper-bundle.min.css">
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fancyapps/ui@5.0.36/dist/fancybox/fancybox.css">
+  <link rel="stylesheet" href="css/media.css">
   <script src="https://cdn.tailwindcss.com"></script>
 
   <script>
@@ -47,6 +50,9 @@
   </script>
   <script src="js/landing.js" defer></script>
   <script src="js/validation.js" defer></script>
+  <script src="https://cdn.jsdelivr.net/npm/swiper@11.2.10/swiper-bundle.min.js" defer></script>
+  <script src="https://cdn.jsdelivr.net/npm/@fancyapps/ui@5.0.36/dist/fancybox/fancybox.umd.js" defer></script>
+  <script src="js/media.js" defer></script>
 </head>
 <body>
   <a class="skip-link" href="#main">Перейти до основного вмісту</a>
@@ -332,6 +338,55 @@
         </div>
       </div>
     </section>
+    <section id="game-media" class="game-media" aria-labelledby="game-media-title">
+      <div class="game-media-inner">
+        <h2 id="game-media-title">Ігрові вечори в кадрі</h2>
+        <p class="media-intro">Подивіться, як може виглядати вечір із настільними іграми, і виберіть свій формат.</p>
+
+        <h3 id="media-reviews-title">Враження від ігрових вечорів</h3>
+        <p class="media-note">Демонстраційні відгуки для навчального проєкту.</p>
+        <div class="swiper media-swiper" aria-labelledby="media-reviews-title">
+          <div class="swiper-wrapper">
+            <article class="swiper-slide media-review">
+              <h4>Сімейна п’ятниця</h4><p>Діти швидко зрозуміли правила, тож ми встигли зіграти ще одну партію.</p>
+            </article>
+            <article class="swiper-slide media-review">
+              <h4>Вечір із друзями</h4><p>Хотіли гру, де можна багато спілкуватися. Дискусії тривали навіть після партії.</p>
+            </article>
+            <article class="swiper-slide media-review">
+              <h4>Перший бокс</h4><p>Коли є короткий опис і відео, простіше обрати гру без довгого пошуку правил.</p>
+            </article>
+            <article class="swiper-slide media-review">
+              <h4>Гра на асоціації</h4><p>Ілюстрації підказували різні історії. Саме це зробило кожен раунд несподіваним.</p>
+            </article>
+            <article class="swiper-slide media-review">
+              <h4>Кооперативна партія</h4><p>Замість суперництва домовлялися, що робити разом. Добрий варіант для новачків.</p>
+            </article>
+          </div>
+          <div class="media-controls" hidden>
+            <button class="media-button media-prev" type="button" aria-label="Попередній слайд">←</button>
+            <div class="media-pagination" aria-label="Вибір слайда"></div>
+            <button class="media-button media-next" type="button" aria-label="Наступний слайд">→</button>
+            <button class="media-button media-autoplay" type="button">Зупинити автогортання</button>
+          </div>
+        </div>
+
+        <h3>Фотогалерея</h3>
+        <p class="media-note">Натисніть на фото, щоб відкрити галерею та збільшити зображення.</p>
+        <div class="media-gallery">
+          <a href="assets/images/hero-game-night.jpg" data-fancybox="game-night" data-type="image" data-caption="Атмосфера ігрового вечора">
+            <img src="assets/images/hero-game-night.jpg" alt="Атмосфера ігрового вечора" loading="lazy" decoding="async">
+          </a>
+          <a href="assets/images/about-board-game.jpg" data-fancybox="game-night" data-type="image" data-caption="Компоненти настільної гри">
+            <img src="assets/images/about-board-game.jpg" alt="Компоненти настільної гри на столі" loading="lazy" decoding="async">
+          </a>
+          <a href="assets/images/game-bunker.jpg" data-fancybox="game-night" data-type="image" data-caption="Настільна гра «Бункер»">
+            <img src="assets/images/game-bunker.jpg" alt="Коробка настільної гри «Бункер»" loading="lazy" decoding="async">
+          </a>
+        </div>
+      </div>
+    </section>
+
     <section id="feedback" class="feedback section-cream py-12 md:py-16" aria-labelledby="feedback-title">
       <div class="feedback-card mx-auto rounded-2xl bg-white p-5 shadow-sm sm:p-8">
         <h2 id="feedback-title" class="text-2xl font-extrabold text-dark md:text-3xl">Зворотний зв’язок</h2>
